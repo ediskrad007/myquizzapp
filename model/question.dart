@@ -1,11 +1,17 @@
-class Question {
-  final String title;
-  final List<String> possibleAnswers;
-  final String goodAnswer;
+import 'package:w9_practice/model/answer.dart';
 
-  const Question({
+class Question {
+  final int questionId ;
+  final String title;
+  final List<Answer> possibleAnswers;
+  final int goodAnswerId;
+  int? playerAnsId ;
+
+   Question({
+    required this.questionId ,
     required this.title,
     required this.possibleAnswers,
-    required this.goodAnswer,
+    required this.goodAnswerId,
+    this.playerAnsId
   });
 }

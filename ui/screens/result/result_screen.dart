@@ -4,11 +4,12 @@ import '../../widgets/app_button.dart';
 class ResultScreen extends StatelessWidget {
   const ResultScreen(
       {super.key,
-      required this.onReStartPressed});
+      required this.onReStartPressed , required this.score , required this.totalQues});
  
   final VoidCallback onReStartPressed;
-
-  int get score => 10;      // To be replaced with actual score logic
+   final int totalQues ;
+   final int score ;
+  // int get score => 10;      // To be replaced with actual score logic
  
   @override
   Widget build(BuildContext context) {
@@ -16,7 +17,7 @@ class ResultScreen extends StatelessWidget {
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          Text("You got $score !",
+          Text("You got $score on $totalQues!",
           style : const TextStyle(fontSize: 25, color: Colors.white)),
         
           const SizedBox(height: 30),
